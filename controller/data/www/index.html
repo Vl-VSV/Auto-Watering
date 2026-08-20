@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Настройка полива</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header class="app-header">
+      <div class="app-header__brand">
+        <span class="app-header__leaf">🌿</span>
+        <h1>Полив</h1>
+      </div>
+      <p class="app-header__hint">Портал доступен первые 7 минут после включения</p>
+    </header>
+
+    <nav class="tabs" role="tablist">
+      <button class="tabs__btn is-active" data-tab="nodes" role="tab" aria-selected="true">
+        Узлы
+      </button>
+      <button class="tabs__btn" data-tab="calibration" role="tab" aria-selected="false">
+        Калибровка
+      </button>
+    </nav>
+
+    <main class="content">
+      <section id="tab-nodes" class="tab-panel is-active">
+        <div id="nodes-list" class="cards"></div>
+        <button id="add-node" class="btn btn--outline btn--block">+ Добавить узел</button>
+        <button id="save-nodes" class="btn btn--primary btn--block">Сохранить узлы</button>
+        <button id="test-watering" class="btn btn--outline btn--block">
+          💧 Тестовый полив сейчас
+        </button>
+        <p class="hint">
+          Польёт все узлы прямо сейчас по текущим настройкам, без учёта расписания —
+          чтобы наглядно увидеть объёмы.
+        </p>
+      </section>
+
+      <section id="tab-calibration" class="tab-panel">
+        <div class="card">
+          <h2>Калибровка насоса</h2>
+          <label class="field">
+            <span>Секунд на 100&nbsp;мл</span>
+            <input id="seconds-per-100ml" type="number" min="0" step="1" />
+          </label>
+        </div>
+
+        <h2 class="section-title">База растений</h2>
+        <div id="profiles-list" class="cards"></div>
+        <button id="add-profile" class="btn btn--outline btn--block">+ Добавить растение</button>
+        <button id="save-calibration" class="btn btn--primary btn--block">
+          Сохранить калибровку
+        </button>
+      </section>
+    </main>
+
+    <div id="toast" class="toast"></div>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

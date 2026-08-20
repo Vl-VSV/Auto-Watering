@@ -1,0 +1,17 @@
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- PlatformIO build output ---
+.pio/
+
+# --- scratch / local-only ---
+.scratch/
+_to_delete/
+Publishing/
+
+# --- backups ---
+*.bak
+*.blend1
